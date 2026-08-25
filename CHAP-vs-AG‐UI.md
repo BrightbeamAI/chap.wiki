@@ -104,7 +104,7 @@ Use both when a live user-facing agent performs consequential work that must be 
 
 - [CHAP with LangGraph human-in-the-loop](CHAP-with-LangGraph-Human-in-the-Loop)
 - [Why AI audit logs do not capture human judgement](Why-AI-Audit-Logs-Do-Not-Capture-Human-Judgement)
-- [MCP, A2A and CHAP: how the open agent stack fits together](MCP-A2A-and-CHAP-The-Open-Agent-Stack)
+- [MCP, A2A and CHAP: how the open agent stack fits together](MCP-A2A-and-CHAP-‐-the-open-agent-stack)
 
 ## Primary sources
 
