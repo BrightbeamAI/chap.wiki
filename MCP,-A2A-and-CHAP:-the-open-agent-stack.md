@@ -103,7 +103,7 @@ This sequence tests CHAP's value without redesigning the complete agent stack.
 
 - [CHAP vs MCP elicitation](CHAP-vs-MCP-Elicitation)
 - [How CHAP works with A2A](How-CHAP-Works-with-A2A)
-- [CHAP vs AG-UI](CHAP-vs-AG-UI)
+- [CHAP vs AG-UI](CHAP-vs-AG‐UI)
 
 ## Primary sources
 
