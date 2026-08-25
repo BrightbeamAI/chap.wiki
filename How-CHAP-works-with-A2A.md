@@ -102,7 +102,7 @@ Use CHAP without A2A when all participants already communicate through the same 
 
 ## Related pages
 
-- [MCP, A2A and CHAP: how the open agent stack fits together](MCP-A2A-and-CHAP-the-open-agent-stack)
+- [MCP, A2A and CHAP: how the open agent stack fits together](MCP-A2A-and-CHAP-‐-the-open-agent-stack)
 - [CHAP vs application-specific approval logs](CHAP-vs-Application-Specific-Approval-Logs)
 - [What CHAP proves, and does not prove, for AI governance](What-CHAP-Proves-for-AI-Governance)
 
