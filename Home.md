@@ -30,7 +30,7 @@ This Wiki is CHAP's explanatory layer. The normative specification, schemas and 
 
 ## How can I build with CHAP?
 
-- [CHAP with LangGraph human-in-the-loop](CHAP-with-LangGraph-Human-in-the-Loop)
+- [CHAP with LangGraph human-in-the-loop](CHAP-with-LangGraph-human‐in‐the‐loop)
 - [Building an independent CHAP implementation](Building-an-Independent-CHAP-Implementation)
 
 ## Canonical project resources
