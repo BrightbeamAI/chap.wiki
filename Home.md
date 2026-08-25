@@ -18,7 +18,7 @@ This Wiki is CHAP's explanatory layer. The normative specification, schemas and 
 - [CHAP vs MCP elicitation](CHAP-vs-MCP-Elicitation)
 - [How CHAP works with A2A](How-CHAP-Works-with-A2A)
 - [MCP, A2A and CHAP: how the open agent stack fits together](MCP-A2A-and-CHAP-The-Open-Agent-Stack)
-- [CHAP vs AG-UI](CHAP-vs-AG-UI)
+- [CHAP vs AG-UI](CHAP-vs-AG‐UI)
 - [CHAP vs workflow engines](CHAP-vs-Workflow-Engines)
 
 ## How does CHAP capture human judgement?
