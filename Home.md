@@ -23,7 +23,7 @@ This Wiki is CHAP's explanatory layer. The normative specification, schemas and 
 
 ## How does CHAP capture human judgement?
 
-- [CHAP vs application-specific approval logs](CHAP-vs-Application-Specific-Approval-Logs)
+- [CHAP vs application-specific approval logs](CHAP-vs-application‐specific-approval-logs)
 - [Why AI audit logs do not capture human judgement](Why-AI-Audit-Logs-Do-Not-Capture-Human-Judgement)
 - [From human override to learning signal](From-Human-Override-to-Learning-Signal)
 - [What CHAP proves, and does not prove, for AI governance](What-CHAP-Proves-for-AI-Governance)
