@@ -112,7 +112,6 @@ The first statement is specific and testable. The second combines several claims
 
 - [Why AI audit logs do not capture human judgement](Why-AI-Audit-Logs-Do-Not-Capture-Human-Judgement)
 - [From human override to learning signal](From-Human-Override-to-Learning-Signal)
-- [CHAP vs application-specific approval logs](CHAP-vs-Application-Specific-Approval-Logs)
 
 ## Primary sources
 
