@@ -95,7 +95,7 @@ Add CHAP when several frameworks or organisations share the process, modified ag
 
 ## Related pages
 
-- [CHAP with LangGraph human-in-the-loop](CHAP-with-LangGraph-Human-in-the-Loop)
+- [CHAP with LangGraph human-in-the-loop](CHAP-with-LangGraph-human‐in‐the‐loop)
 - [CHAP vs application-specific approval logs](CHAP-vs-Application-Specific-Approval-Logs)
 - [MCP, A2A and CHAP: how the open agent stack fits together](MCP-A2A-and-CHAP-The-Open-Agent-Stack)
 
